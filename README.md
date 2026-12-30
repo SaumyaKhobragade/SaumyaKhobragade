@@ -1,35 +1,25 @@
 <h1 align="center">Saumya Khobragade</h1>
 <p align="center">
-  <strong>AI & Machine Learning Enthusiast</strong> • 
-  <strong>Full-Stack Developer</strong> • 
-  <strong>Competitive Programmer</strong>
+  <strong>Machine Learning • Full-Stack Development • Competitive Programming</strong>
 </p>
 
 <p align="center">
-  Building scalable systems • Solving complex problems • Applying AI to real-world challenges
+  <strong><a href="https://saumyakhobragade.dev/">View my portfolio</a></strong> ·
+  <a href="https://github.com/SaumyaKhobragade/SaumyaKhobragade/blob/main/resume.pdf">Résumé</a> ·
+  <a href="https://linkedin.com/in/saumya-khobragade">LinkedIn</a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/SaumyaKhobragade/SaumyaKhobragade/blob/main/resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-View%20Resume-black?style=for-the-badge&logo=readme&logoColor=white"/>
-  </a>
-</p>
-
----
 
 ## 👨‍💻 About Me
 
-I am a Computer Science student with a strong foundation in Data Structures & Algorithms and full-stack development.  
-My primary focus is Artificial Intelligence and Machine Learning, with the goal of building intelligent, scalable systems that solve real-world problems.
+I'm a computer science student who builds web applications and machine learning systems. I'm especially interested in how to evaluate models when failures are rare and how to make predictions available through APIs.
 
-- Strong problem-solving skills with consistent competitive programming practice  
-- 5-time hackathon winner across national and intra-college competitions  
-- Full-stack development experience (MERN stack)  
-- Python-focused for Machine Learning and AI systems  
-- Interested in scalable architectures and ML deployment  
-- Passionate about building production-ready AI applications  
+I also compete in programming contests and have earned prizes at five hackathons, including three national events.
 
----
+## 🚀 Featured Projects
+
+- **[APS Intelligence](https://github.com/SaumyaKhobragade/APS-Intelligence)** predicts air pressure system failures in Scania trucks. It weighs the cost of missed failures against the cost of false alarms when choosing a prediction threshold.
+- **[NexMeet](https://github.com/SaumyaKhobragade/NexMeet)** supports peer-to-peer video calls and live chat using WebRTC and Socket.IO.
+- **[MineControl](https://github.com/SaumyaKhobragade/MineControl)** lets me start, stop, and monitor a private Minecraft server on AWS EC2 from a Next.js dashboard.
 
 ## 🛠 Technical Skills
 
@@ -40,8 +30,6 @@ My primary focus is Artificial Intelligence and Machine Learning, with the goal 
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-
-
 ### 🌐 Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
@@ -49,21 +37,15 @@ My primary focus is Artificial Intelligence and Machine Learning, with the goal 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-
-
 ### ⚙️ Backend
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 
-
-
 ### 🗄 Databases
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-
 
 ### 🤖 AI / Machine Learning
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -73,8 +55,6 @@ My primary focus is Artificial Intelligence and Machine Learning, with the goal 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-
 
 ### ☁️ Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -87,11 +67,11 @@ My primary focus is Artificial Intelligence and Machine Learning, with the goal 
 
 ## 🏆 Hackathon Achievements
 
-- **HackNagpur 2.0 (National Level)** — 2nd Place | ₹50,000  
-- **Technex Hackathon (National Level)** — 3rd Place | ₹10,000  
-- **ByteQuest (National Level)** — 3rd Place | ₹2,000  
-- **Ecothon (Intra-College)** — 2nd Place | ₹2,500  
-- **FileCoin Hackathon (Intra-College)** — 4th Place | ₹1,500  
+- **HackNagpur 2.0 (National Level)** — 2nd Place | ₹50,000
+- **Technex Hackathon (National Level)** — 3rd Place | ₹10,000
+- **ByteQuest (National Level)** — 3rd Place | ₹2,000
+- **Ecothon (Intra-College)** — 2nd Place | ₹2,500
+- **Filecoin Hackathon (Intra-College)** — 4th Place | ₹1,500
 
 ---
 
@@ -102,12 +82,6 @@ My primary focus is Artificial Intelligence and Machine Learning, with the goal 
     <img src="https://leetcard.jacoblin.cool/SaumyaK_09?theme=nord&font=baloo&ext=contest" />
   </a>
 </p>
-
-### 📊 Ratings
-
-- **LeetCode:** 1526  
-- **CodeChef:** 1462  
-- **Codeforces:** 823  
 
 <p align="center">
   <a href="https://leetcode.com/u/SaumyaK_09">
@@ -120,17 +94,6 @@ My primary focus is Artificial Intelligence and Machine Learning, with the goal 
     <img src="https://img.shields.io/badge/Codeforces-Profile-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
 </p>
-
----
-
-## 🔬 Machine Learning Interests
-
-- Applied Machine Learning  
-- Model Optimization & Evaluation  
-- Deep Learning Architectures  
-- ML Model Deployment (API-based)  
-- Scalable AI Systems  
-- Data-Driven System Design  
 
 ---
 
