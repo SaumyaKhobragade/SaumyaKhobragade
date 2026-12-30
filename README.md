@@ -1,125 +1,47 @@
-<h1 align="center">Saumya Khobragade</h1>
-<p align="center">
-  <strong>Machine Learning • Full-Stack Development • Competitive Programming</strong>
-</p>
+<img src="./assets/profile.svg" width="100%" alt="Saumya Khobragade — Machine learning and full-stack development">
 
 <p align="center">
-  <strong><a href="https://saumyakhobragade.dev/">View my portfolio</a></strong> ·
-  <a href="https://github.com/SaumyaKhobragade/SaumyaKhobragade/blob/main/resume.pdf">Résumé</a> ·
-  <a href="https://linkedin.com/in/saumya-khobragade">LinkedIn</a>
+  <a href="https://saumyakhobragade.dev/"><img src="./assets/portfolio.svg" width="30%" alt="Portfolio"></a>&nbsp;
+  <a href="https://github.com/SaumyaKhobragade/SaumyaKhobragade/blob/main/resume.pdf"><img src="./assets/resume.svg" width="30%" alt="Resume"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/saumya-khobragade/"><img src="./assets/linkedin.svg" width="30%" alt="LinkedIn"></a>
 </p>
 
-## 👨‍💻 About Me
+I'm a computer science undergraduate at **Ramdeobaba University** in Nagpur. I build machine learning applications and the backend systems that support them. My recent work explores how to detect rare equipment failures and coordinate patient triage across hospitals.
 
-I'm a computer science student who builds web applications and machine learning systems. I'm especially interested in how to evaluate models when failures are rare and how to make predictions available through APIs.
+## Selected work
 
-I also compete in programming contests and have earned prizes at five hackathons, including three national events.
+### [APS Intelligence](https://github.com/SaumyaKhobragade/APS-Intelligence)
 
-## 🚀 Featured Projects
+I trained models on 60,000 records with 170 sensor features to predict air pressure system failures in Scania trucks. The dashboard lets users compare models and see how changing the decision threshold affects the cost of missed failures and false alarms.
 
-- **[APS Intelligence](https://github.com/SaumyaKhobragade/APS-Intelligence)** predicts air pressure system failures in Scania trucks. It weighs the cost of missed failures against the cost of false alarms when choosing a prediction threshold.
-- **[NexMeet](https://github.com/SaumyaKhobragade/NexMeet)** supports peer-to-peer video calls and live chat using WebRTC and Socket.IO.
-- **[MineControl](https://github.com/SaumyaKhobragade/MineControl)** lets me start, stop, and monitor a private Minecraft server on AWS EC2 from a Next.js dashboard.
+`Python`  `XGBoost`  `FastAPI`  `Next.js`
 
-## 🛠 Technical Skills
+### Vitality
 
-### 💻 Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+I built a triage platform that tracks patient surges across hospitals. It shows how injury severity, waiting time, and signs of distress contribute to each patient's priority score.
 
-### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
+`Java`  `Spring Boot`  `PyTorch`  `OpenCV`
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+### [NexMeet](https://github.com/SaumyaKhobragade/NexMeet)
 
-### 🗄 Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+I built a video conferencing app with peer-to-peer calls and live chat. Socket.IO handles the signaling that lets participants establish a WebRTC connection.
 
-### 🤖 AI / Machine Learning
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
-![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+`React`  `Node.js`  `Socket.IO`  `WebRTC`
 
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+[Explore more projects on my portfolio →](https://saumyakhobragade.dev/)
+
+## Hackathon awards
+
+| Competition | Level | Place | Prize |
+| :--- | :--- | ---: | ---: |
+| HackNagpur 2.0 | National | 2nd | ₹50,000 |
+| Technex | National | 3rd | ₹10,000 |
+| ByteQuest | National | 3rd | ₹2,000 |
+| Ecothon | Intra-college | 2nd | ₹2,500 |
+| Filecoin | Intra-college | 4th | ₹1,500 |
+
+**Competitive programming** &nbsp; [LeetCode](https://leetcode.com/u/SaumyaK_09/) · [CodeChef](https://www.codechef.com/users/saumya_9425) · [Codeforces](https://codeforces.com/profile/Saumya09)
 
 ---
 
-## 🏆 Hackathon Achievements
-
-- **HackNagpur 2.0 (National Level)** — 2nd Place | ₹50,000
-- **Technex Hackathon (National Level)** — 3rd Place | ₹10,000
-- **ByteQuest (National Level)** — 3rd Place | ₹2,000
-- **Ecothon (Intra-College)** — 2nd Place | ₹2,500
-- **Filecoin Hackathon (Intra-College)** — 4th Place | ₹1,500
-
----
-
-## 🧠 Competitive Programming
-
-<p align="center">
-  <a href="https://leetcode.com/u/SaumyaK_09/">
-    <img src="https://leetcard.jacoblin.cool/SaumyaK_09?theme=nord&font=baloo&ext=contest" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/SaumyaK_09">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-  <a href="https://www.codechef.com/users/saumya_9425">
-    <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
-  <a href="https://codeforces.com/profile/Saumya09">
-    <img src="https://img.shields.io/badge/Codeforces-Profile-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats-saumyakhobragades-projects.vercel.app/api?username=SaumyaKhobragade&show_icons=true&theme=github_dark&hide_border=true&border_radius=8&cache_seconds=1800&v=4" />
-  <br/>
-  <img src="https://github-readme-stats-saumyakhobragades-projects.vercel.app/api/top-langs/?username=SaumyaKhobragade&theme=github_dark&layout=compact&hide_border=true&border_radius=8&cache_seconds=1800&v=4" />
-</p>
-
----
-
-## 🌐 Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/saumya-khobragade">
-    <img src="https://img.shields.io/badge/LinkedIn-Saumya%20Khobragade-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:khobragadesaumya@gmail.com">
-    <img src="https://img.shields.io/badge/Email-khobragadesaumya-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  Open to impactful opportunities in AI, ML, and scalable backend systems.
-</p>
+I'm open to opportunities in machine learning and backend engineering. [Email me](mailto:khobragadesaumya@gmail.com)
