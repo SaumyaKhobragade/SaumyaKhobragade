@@ -1,9 +1,9 @@
 <img src="./assets/profile.svg" width="100%" alt="Saumya Khobragade — Machine learning and full-stack development">
 
 <p align="center">
-  <a href="https://saumyakhobragade.dev/"><img src="./assets/portfolio.svg" width="120" alt="Portfolio"></a>&nbsp;
-  <a href="https://github.com/SaumyaKhobragade/SaumyaKhobragade/blob/main/resume.pdf"><img src="./assets/resume.svg" width="120" alt="Resume"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/saumya-khobragade/"><img src="./assets/linkedin.svg" width="120" alt="LinkedIn"></a>
+  <a href="https://saumyakhobragade.dev/"><picture><source media="(max-width: 480px)" srcset="./assets/portfolio-mobile.svg"><img src="./assets/portfolio.svg" alt="Portfolio"></picture></a>
+  <a href="https://github.com/SaumyaKhobragade/SaumyaKhobragade/blob/main/resume.pdf"><picture><source media="(max-width: 480px)" srcset="./assets/resume-mobile.svg"><img src="./assets/resume.svg" alt="Resume"></picture></a>
+  <a href="https://www.linkedin.com/in/saumya-khobragade/"><picture><source media="(max-width: 480px)" srcset="./assets/linkedin-mobile.svg"><img src="./assets/linkedin.svg" alt="LinkedIn"></picture></a>
 </p>
 
 I'm a computer science undergraduate at **Ramdeobaba University** in Nagpur. I build machine learning applications and the backend systems that support them. My recent work explores how to detect rare equipment failures and coordinate patient triage across hospitals.
@@ -33,9 +33,8 @@ I built a video conferencing app with peer-to-peer calls and live chat. Socket.I
 ## Technical skills
 
 <!-- Brand marks from Simple Icons (CC0), with custom symbols for XGBoost, CatBoost and Matplotlib. -->
-**Languages**
-
 <p>
+  <strong>Languages</strong><br>
   <img src="./assets/skills/python.svg" alt="Python">
   <img src="./assets/skills/openjdk.svg" alt="Java">
   <img src="./assets/skills/typescript.svg" alt="TypeScript">
@@ -43,9 +42,8 @@ I built a video conferencing app with peer-to-peer calls and live chat. Socket.I
   <img src="./assets/skills/c.svg" alt="C">
 </p>
 
-**Machine learning**
-
 <p>
+  <strong>Machine learning</strong><br>
   <img src="./assets/skills/pytorch.svg" alt="PyTorch">
   <img src="./assets/skills/tensorflow.svg" alt="TensorFlow">
   <img src="./assets/skills/scikitlearn.svg" alt="scikit-learn">
@@ -54,18 +52,16 @@ I built a video conferencing app with peer-to-peer calls and live chat. Socket.I
   <img src="./assets/skills/opencv.svg" alt="OpenCV">
 </p>
 
-**Data analysis**
-
 <p>
+  <strong>Data analysis</strong><br>
   <img src="./assets/skills/numpy.svg" alt="NumPy">
   <img src="./assets/skills/pandas.svg" alt="pandas">
   <img src="./assets/skills/scipy.svg" alt="SciPy">
   <img src="./assets/skills/matplotlib.svg" alt="Matplotlib">
 </p>
 
-**Frontend**
-
 <p>
+  <strong>Frontend</strong><br>
   <img src="./assets/skills/react.svg" alt="React">
   <img src="./assets/skills/nextdotjs.svg" alt="Next.js">
   <img src="./assets/skills/html5.svg" alt="HTML5">
@@ -73,9 +69,8 @@ I built a video conferencing app with peer-to-peer calls and live chat. Socket.I
   <img src="./assets/skills/bootstrap.svg" alt="Bootstrap">
 </p>
 
-**Backend**
-
 <p>
+  <strong>Backend</strong><br>
   <img src="./assets/skills/fastapi.svg" alt="FastAPI">
   <img src="./assets/skills/springboot.svg" alt="Spring Boot">
   <img src="./assets/skills/nodedotjs.svg" alt="Node.js">
@@ -83,17 +78,15 @@ I built a video conferencing app with peer-to-peer calls and live chat. Socket.I
   <img src="./assets/skills/socketdotio.svg" alt="Socket.IO">
 </p>
 
-**Databases**
-
 <p>
+  <strong>Databases</strong><br>
   <img src="./assets/skills/mysql.svg" alt="MySQL">
   <img src="./assets/skills/mongodb.svg" alt="MongoDB">
   <img src="./assets/skills/supabase.svg" alt="Supabase">
 </p>
 
-**Cloud & DevOps**
-
 <p>
+  <strong>Cloud & DevOps</strong><br>
   <img src="./assets/skills/amazonaws.svg" alt="AWS">
   <img src="./assets/skills/docker.svg" alt="Docker">
   <img src="./assets/skills/githubactions.svg" alt="GitHub Actions">
@@ -103,13 +96,9 @@ I built a video conferencing app with peer-to-peer calls and live chat. Socket.I
 
 ## Hackathon awards
 
-| Competition | Level | Place | Prize |
-| :--- | :--- | ---: | ---: |
-| HackNagpur 2.0 | National | 2nd | ₹50,000 |
-| Technex | National | 3rd | ₹10,000 |
-| ByteQuest | National | 3rd | ₹2,000 |
-| Ecothon | Intra-college | 2nd | ₹2,500 |
-| Filecoin | Intra-college | 4th | ₹1,500 |
+<p align="center">
+  <img src="./assets/awards.svg" width="500" alt="HackNagpur 2.0, National, 2nd, ₹50,000; Technex, National, 3rd, ₹10,000; ByteQuest, National, 3rd, ₹2,000; Ecothon, Intra-college, 2nd, ₹2,500; Filecoin, Intra-college, 4th, ₹1,500">
+</p>
 
 ## Competitive programming
 
@@ -117,13 +106,15 @@ I built a video conferencing app with peer-to-peer calls and live chat. Socket.I
   <a href="https://leetcode.com/u/SaumyaK_09/"><img src="https://leetcard.jacoblin.cool/SaumyaK_09?theme=dark&font=Inter&ext=contest&colors=0b1928,29445e,f4f9ff,bfd1e3,67e8d2,50d4a3,f2bc68,fa8295" width="500" alt="LeetCode problems solved and contest rating history"></a>
 </p>
 
-[LeetCode](https://leetcode.com/u/SaumyaK_09/) · [CodeChef](https://www.codechef.com/users/saumya_9425) · [Codeforces](https://codeforces.com/profile/Saumya09)
+<p align="center">
+  <a href="https://leetcode.com/u/SaumyaK_09/">LeetCode</a> &nbsp;·&nbsp; <a href="https://www.codechef.com/users/saumya_9425">CodeChef</a> &nbsp;·&nbsp; <a href="https://codeforces.com/profile/Saumya09">Codeforces</a>
+</p>
 
 ## GitHub statistics
 
 <p align="center">
-  <img src="https://github-readme-stats-saumyakhobragades-projects.vercel.app/api?username=SaumyaKhobragade&bg_color=0b1928&title_color=67e8d2&text_color=bfd1e3&icon_color=67e8d2&hide_border=true&border_radius=10&cache_seconds=1800&show_icons=true&rank_icon=github" width="51%" alt="Saumya’s GitHub activity">
-  <img src="https://github-readme-stats-saumyakhobragades-projects.vercel.app/api/top-langs/?username=SaumyaKhobragade&bg_color=0b1928&title_color=67e8d2&text_color=bfd1e3&icon_color=67e8d2&hide_border=true&border_radius=10&cache_seconds=1800&layout=compact&card_width=364" width="47%" alt="Most used languages in public repositories">
+  <img src="https://github-readme-stats-saumyakhobragades-projects.vercel.app/api?username=SaumyaKhobragade&bg_color=0b1928&title_color=67e8d2&text_color=bfd1e3&icon_color=67e8d2&hide_border=true&border_radius=10&cache_seconds=1800&show_icons=true&rank_icon=github" width="382" alt="Saumya’s GitHub activity">
+  <img src="https://github-readme-stats-saumyakhobragades-projects.vercel.app/api/top-langs/?username=SaumyaKhobragade&bg_color=0b1928&title_color=67e8d2&text_color=bfd1e3&icon_color=67e8d2&hide_border=true&border_radius=10&cache_seconds=1800&layout=compact&card_width=364" width="352" alt="Most used languages in public repositories">
 </p>
 
 ---
